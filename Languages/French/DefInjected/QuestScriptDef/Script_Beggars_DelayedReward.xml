@@ -11,13 +11,13 @@
     <li>questName->Beggar delayed reward</li>
   -->
   <Beggars_DelayedReward.questNameRules.rulesStrings>
-    <li>questName-&gt;Récompense différée d'un mendiant</li>
+    <li>questName->Récompense différée d'un mendiant</li>
   </Beggars_DelayedReward.questNameRules.rulesStrings>
   <Beggars_DelayedReward.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;une récompense différée pour une quête de mendiant</li>
+    <li>questDescription->une récompense différée pour une quête de mendiant</li>
   </Beggars_DelayedReward.questDescriptionRules.rulesStrings>
   <Beggars_DelayedReward.questContentRules.rulesStrings>
-    <li>rewardLetterLabel-&gt;Récompense de la charité</li>
-    <li>rewardLetterText-&gt;[rewardGiver_nameDef] vous a contacté. Il y a [rewardDelayTicks_duration], vous lui êtes venu en aide dans une situation désespérée.\n\nDepuis, [rewardGiver_pronoun] a repris pied et souhaite maintenant vous récompenser comme il se doit pour votre aide. [rewardGiver_pronoun] vous envoie ceci par capsule de largage :\n\n[listOfRewards]</li>
+    <li>rewardLetterLabel->Récompense de la charité</li>
+    <li>rewardLetterText->[rewardGiver_nameDef] vous a contacté. Il y a [rewardDelayTicks_duration], vous lui êtes venu en aide dans une situation désespérée.\n\nDepuis, [rewardGiver_pronoun] a repris pied et souhaite maintenant vous récompenser comme il se doit pour votre aide. [rewardGiver_pronoun] vous envoie ceci par capsule de largage :\n\n[listOfRewards]</li>
   </Beggars_DelayedReward.questContentRules.rulesStrings>
 </LanguageData>
